@@ -9,14 +9,14 @@
   "dependencies": {
     "browser-sync": "^3.0.4",
     "decache": "^4.1.0",
-    "gulp": "^3.9.1",
+    "gulp": "^5.0.1",
     "gulp-autoprefixer": "^4.0.0",
     "gulp-liquify": "^0.0.6",
     "gulp-rename": "^1.2.2",
     "gulp-sass": "^3.1.0",
     "gulp-sourcemaps": "^2.6.0",
     "gulp-typescript": "^3.2.1",
-    "npm": "^6.1.0",
+    "npm": "^12.2.3",
     "package.json": "^2.0.1",
     "typescript": "^2.4.2"
   }
